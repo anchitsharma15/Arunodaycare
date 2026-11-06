@@ -7,7 +7,7 @@
   var gaEnabled = production && /^G-[A-Z0-9]+$/.test(config.ga4MeasurementId || "");
   var allowedEvents = new Set([
     "project_enquiry", "start_conversation", "whatsapp_click",
-    "phone_click", "email_click", "explore_products"
+    "phone_click", "email_click", "explore_products", "chat_open"
   ]);
 
   function loadScript(src) {

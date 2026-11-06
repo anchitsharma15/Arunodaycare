@@ -1,0 +1,25 @@
+# ArunodayCare
+
+> Websites, web applications, analytics and automation services.
+
+## Services
+- [Websites](https://arunodaycare.com/websites.html): Website design, development, redesign and maintenance for businesses. Explore BeauteFest, LifeShots and Windsor Embro, then discuss your website.
+- [Website development](https://arunodaycare.com/website-development.html): Business website design and development with responsive pages, clear service content and enquiry journeys. See BeauteFest and Windsor Embro projects.
+- [Website redesign](https://arunodaycare.com/website-redesign.html): Website redesign and revamp services to improve navigation, mobile layouts, content and enquiries. Explore our LifeShots Photography redesign.
+- [Website maintenance](https://arunodaycare.com/website-maintenance.html): Website maintenance for content updates, broken-link fixes and ongoing improvements. Discuss support for your existing business website.
+- [Web apps](https://arunodaycare.com/apps.html): Custom web application and PWA development for business workflows. Explore SolarStock and FeeFlow and plan the features your application needs.
+- [PWA development](https://arunodaycare.com/pwa-development.html): Custom progressive web app development for business workflows. Plan installation, offline access and integrations around your users and supported devices.
+- [Business systems](https://arunodaycare.com/business.html): Explore AI agent development, Power BI reporting, Microsoft Fabric, workflow automation, technology consulting and executive training from ArunodayCare.
+
+## Delivered work
+- [BeauteFest](https://arunodaycare.com/beautefest-website.html): Retail website.
+- [LifeShots Photography](https://arunodaycare.com/lifeshots-website-redesign.html): Photography website redesign.
+- [Windsor Embro](https://arunodaycare.com/windsor-embro-website.html): Custom embroidery website.
+- [SolarStock](https://arunodaycare.com/solarstock-inventory-app.html): Inventory management application.
+- [FeeFlow](https://arunodaycare.com/feeflow-tuition-app.html): Tuition fee tracking application.
+
+## Contact
+- Website: https://arunodaycare.com/#contact
+- Email: info@arunodaycare.com
+
+This is a navigation summary of public pages. It is not a ranking or indexing directive.
