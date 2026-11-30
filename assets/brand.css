@@ -23,3 +23,6 @@ body{font-family:Inter,Arial,sans-serif;line-height:1.625;background:#fff;color:
 .story-link{display:flex;width:fit-content;margin-top:18px!important;font-size:13px;line-height:1.6}
 .case-image{padding-bottom:32px}.case-image img{width:100%;max-width:1000px;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:16px;border:1px solid var(--line);background:var(--soft)}.case-image .note{margin-top:12px}
 @media(max-width:800px){.seo-links{grid-template-columns:1fr}.seo-prose h2{font-size:28px}.breadcrumbs{margin-bottom:24px;gap:8px}.story-link{font-size:13px}}
+
+.footer-maintainer { display: grid; gap: 0.45rem; }
+.footer-maintainer-label { color: #bcc9d8; font-size: 0.8125rem; line-height: 1.4; }
